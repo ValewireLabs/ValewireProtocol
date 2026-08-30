@@ -20,6 +20,6 @@ Then open `http://127.0.0.1:8080/`.
 - Contract address: TBA
 - GitHub: <https://github.com/ValewireLabs/ValewireProtocol>
 - Twitter / X: TBA
-- Pump.fun: TBA
+- Pons Family Launchpad: <https://www.ponsfamily.com/launchpad>
 
 Valewire is an independent protocol in development and is not affiliated with or endorsed by Robinhood Markets, Inc.
